@@ -1,4 +1,7 @@
 # VikingX
+
+A trading server for [OKX](https://www.okx.com), written in Go. It places market orders from webhook alerts, records trades in Postgres, and serves a dashboard of positions, trades, and instruments.
+
 ## Instructions
 ### Quickstart
 To run:
